@@ -4,6 +4,7 @@ I'm electronics and systems student.
 
 Studying math and physics.
 I write about papers, reaches, ideas and what I'm building.
+My Substack Letters https://falaoub1.substack.com/
 
 
 
