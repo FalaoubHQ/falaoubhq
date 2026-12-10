@@ -1,11 +1,11 @@
-### Hey, I'm Falaoub 
+`### Hey, I'm Falaoub 
 
 I'm electronics and systems student.
 
 Studying math and physics.
 I write about papers, reaches, ideas and what I'm building.
 
-My Substack Letters https://falaoub1.substack.com/
+For my Substack [Falaoub Letters](https://falaoub1.substack.com/), you can also find me at [X](https://x.com/Falaoub).
 
 
 
