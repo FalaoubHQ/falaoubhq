@@ -1,4 +1,11 @@
-## Hi there 👋
+### Hey, I'm Falaoub 
+
+I'm electronics and systems student.
+
+Studying math and physics.
+I write about papers, reaches, ideas and what I'm building.
+
+
 
 <!--
 **FalaoubHQ/falaoubhq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
